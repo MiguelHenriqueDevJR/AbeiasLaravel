@@ -16,6 +16,9 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             AdminSeeder::class,
+            ProdutoSeeder::class,
+            PedidoSeeder::class,
+            ProdutoPedidoSeeder::class,
         ]);
     }
 }

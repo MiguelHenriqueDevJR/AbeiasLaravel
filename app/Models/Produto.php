@@ -15,7 +15,7 @@ class Produto extends Model
         'preco_atual',
         'ativo',
         'descricao',
-        'tipo_Produto',
+        'tipo_produto',
         'imagem_url',
     ];
 

@@ -21,7 +21,7 @@
 
                 <input type="file" name="imagem" accept="image/*" class="form-control mb-2">
 
-                <select name="tipo_Produto" class="form-select bg-dark text-white">
+                <select name="tipo_produto" class="form-select bg-dark text-white">
                     <option value="Lanche">Lanches</option>
                     <option value="Porção">Porções</option>
                     <option value="Bebida">Bebidas</option>

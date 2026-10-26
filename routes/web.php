@@ -35,7 +35,6 @@ Route::middleware(['auth', 'admin'])->group(function () {
 
     // Gerenciamento de Relatórios
     Route::get('pages/relatorioVendas', [RelatorioController::class, 'index'])->name('relatorioVendas');
-    Route::get('/relatorios', [RelatorioController::class, 'index'])->name('relatorios.index');
 });
 
 //Cliente

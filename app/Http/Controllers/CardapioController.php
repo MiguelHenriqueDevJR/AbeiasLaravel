@@ -16,7 +16,7 @@ class CardapioController extends Controller
     $query = Produto::query()->where('ativo', 1);
 
     if (in_array($filtro, ['Lanche', 'Porção', 'Bebida'])) {
-        $query->where('tipo_Produto', $filtro);
+        $query->where('tipo_produto', $filtro);
     }
 
     if ($busca) {
@@ -50,9 +50,9 @@ class CardapioController extends Controller
     {
         $request->validate([
             'nome_produto' => 'required|string|max:255',
-            'descricao_produto' => 'nullable|string',
+            'descricao_produto' => 'required|string',
             'preco_atual' => 'required|numeric|min:0',
-            'tipo_Produto' => 'required|string',
+            'tipo_produto' => 'required|string',
             'imagem' => 'nullable|image|max:2048',
         ]);
 
@@ -60,7 +60,7 @@ class CardapioController extends Controller
             'nome_produto' => $request->nome_produto,
             'descricao' => $request->descricao_produto,
             'preco_atual' => $request->preco_atual,
-            'tipo_Produto' => $request->tipo_Produto,
+            'tipo_produto' => $request->tipo_produto,
             'imagem_url' => $this->enviarImagem($request),
             'ativo' => 1,
         ]);
@@ -71,7 +71,7 @@ class CardapioController extends Controller
     public function atualizar(Request $request, $id)
     {
         $request->validate([
-            'descricao_produto' => 'nullable|string',
+            'descricao_produto' => 'required|string',
             'preco_atual' => 'required|numeric|min:0',
             'imagem' => 'nullable|image|max:2048',
         ]);
