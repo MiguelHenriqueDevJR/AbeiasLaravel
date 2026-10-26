@@ -5,7 +5,6 @@
 @section('content')
     <div class="container py-5 bg-dark rounded-3">
 
-        {{-- Título e filtro de período --}}
         <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4 mt-5">
             <div>
                 <h2 class="fw-bold text-white mb-0">Relatórios</h2>
@@ -23,7 +22,6 @@
             </form>
         </div>
 
-        {{-- Indicadores --}}
         <div class="row g-3 mb-4">
             <div class="col-md-4">
                 <div class="rel-card p-3 rounded-3">
@@ -51,7 +49,6 @@
 
         <div class="row g-3">
 
-            {{-- Gráfico de pedidos --}}
             <div class="col-md-7">
                 <div class="rel-card p-3 rounded-3 h-100">
                     <p class="rel-titulo text-white fw-medium mb-3">Pedidos no período</p>
@@ -74,7 +71,6 @@
                 </div>
             </div>
 
-            {{-- Produtos mais vendidos --}}
             <div class="col-md-5">
                 <div class="rel-card p-3 rounded-3 h-100">
                     <p class="rel-titulo text-white fw-medium mb-3">Produtos mais vendidos</p>
@@ -100,7 +96,6 @@
 
         </div>
 
-        {{-- Clientes com mais pedidos --}}
         <div class="rel-card mt-4 p-3 rounded-3">
             <p class="rel-titulo text-white fw-medium mb-3">Clientes com mais pedidos</p>
 
